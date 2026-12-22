@@ -52,3 +52,6 @@ testem.log
 .DS_Store
 Thumbs.db
 nohup.out
+
+# Local agent memory
+.claude/agent-memory/
